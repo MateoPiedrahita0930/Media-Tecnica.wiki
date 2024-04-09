@@ -4,6 +4,8 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/d5ec73b0-625c-44c4-82a4-54004870c8e7)
 
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/56744ea7-3bb0-4b27-bca6-1244d3b5c604)
+
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/b3fd392e-cdc7-4bf2-aca7-b790331561f7)
 
 
