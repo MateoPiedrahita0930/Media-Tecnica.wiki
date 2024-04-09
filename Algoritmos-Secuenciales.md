@@ -8,7 +8,8 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/b3fd392e-cdc7-4bf2-aca7-b790331561f7)
 
-![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/eab3ebb9-5fa0-42dd-a450-7af27632a802)
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/844b9a04-e962-4cd7-830a-62b1be498f0b)
+
 
 
 
