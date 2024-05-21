@@ -13,6 +13,10 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/6c3d13dd-b3b9-4458-a376-0280a96135ad)
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/2f6088ec-862b-4e06-ab8f-649fb3d29460)
 ![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/f287965e-8d6a-494a-bcdc-02c2656a039d)
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/12910d39-f348-472e-a7af-fe97e24d7e83)
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/c99803d4-bd88-45d5-ad35-f3bc120aee75)
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/4540408e-6f3d-424b-b2f5-10d99ef19100)
+![image](https://github.com/MateoPiedrahita0930/Media-Tecnica/assets/101751066/0a637850-621f-4082-a561-111ec48130cb)
 
 
 
